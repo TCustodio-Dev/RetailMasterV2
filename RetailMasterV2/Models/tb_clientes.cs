@@ -1,0 +1,33 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+using Microsoft.EntityFrameworkCore;
+
+namespace RetailMasterV2.Models
+{
+    public partial class tb_clientes
+    {
+        [Key]
+        public int cl_id { get; set; }
+
+        [Required]
+        [StringLength(100)]
+
+        public string cl_nome { get; set; }
+
+        [Required]
+        [StringLength(15)]
+
+        public string cl_cpf { get; set; }
+
+        [StringLength(50)]
+
+        public string cl_email { get; set; }
+
+        [StringLength(14)]
+
+        public string cl_telefone { get; set; }
+    }
+}
+
